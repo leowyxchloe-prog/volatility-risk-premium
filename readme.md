@@ -140,19 +140,6 @@ jupyter lab notebooks/ivr.ipynb
 
 The notebook runs offline in under a minute using the files in `data/`. Delete a price file to download it again from Yahoo Finance or FRED. Section 7 uses the saved 14 December 2026 option snapshot; set `SNAPSHOT = None` to download a fresh option chain.
 
-## Project structure
-
-```
-├── notebooks/
-│   └── ivr.ipynb                       full analysis
-├── data/
-│   ├── spx.parquet                     S&P 500 daily OHLC (Yahoo Finance)
-│   ├── vix.parquet                     VIX (Yahoo Finance)
-│   ├── vix3m.parquet                   VIX3M (Yahoo Finance)
-│   ├── tbill_3m.parquet                3-month T-bill rate (FRED)
-│   └── spx_options_YYYYMMDD.parquet    SPX option chain snapshots
-└── requirements.txt
-```
 
 ## Limitations
 
@@ -162,10 +149,3 @@ The notebook runs offline in under a minute using the files in `data/`. Delete a
 - A stress filter checked only once a month
 - An HAR threshold chosen at the edge of its allowed range
 - A single-day volatility surface snapshot
-
-## Next steps
-
-- Daily rather than monthly stress checks
-- A smoother way to choose the HAR threshold, or averaging over thresholds
-- Using skew as a filter
-- Historical option data, to backtest the trade with real options priced off the surface
