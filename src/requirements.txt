@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+pyarrow            
+yfinance           
+pandas-datareader  
+matplotlib
+seaborn
+statsmodels                
+scikit-learn   
+lightgbm        
+jupyterlab
+ipykernel
+
+
